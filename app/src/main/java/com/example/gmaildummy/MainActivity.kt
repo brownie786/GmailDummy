@@ -26,6 +26,7 @@ class MainActivity : ComponentActivity() {
                     )
                     println("new playground screen")
                     println("Playground branch added")
+                    println("Feature 1 branch codes")
                 }
             }
         }
