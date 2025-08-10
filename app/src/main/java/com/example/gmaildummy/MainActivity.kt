@@ -25,6 +25,7 @@ class MainActivity : ComponentActivity() {
                         modifier = Modifier.padding(innerPadding)
                     )
                     println("new playground screen")
+                    println("Playground branch added")
                 }
             }
         }
